@@ -4,7 +4,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2609.35734-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.35734)
 [![Demo](https://img.shields.io/badge/Video-Demo-547354)](https://geoverse-nvs.github.io/#demo)
 
-[Kerui Ren](https://scholar.google.com/citations?user=5kW5apkAAAAJ), [Tao Lu](https://scholar.google.com/citations?user=Ch28NiIAAAAJ), [Linning Xu](https://eveneveno.github.io/lnxu/), [Changjian Jiang](https://scholar.google.com/citations?user=V4miywEAAAAJ), Hunag Mu, Chunhua Shen, [Mulin Yu<sup>†</sup>](https://scholar.google.com/citations?user=w0Od3hQAAAAJ), [Bo Dai<sup>†</sup>](https://daibo.info/)
+[Kerui Ren](https://scholar.google.com/citations?user=5kW5apkAAAAJ), [Tao Lu](https://scholar.google.com/citations?user=Ch28NiIAAAAJ), [Linning Xu](https://eveneveno.github.io/lnxu/), [Changjian Jiang](https://scholar.google.com/citations?user=V4miywEAAAAJ), Huang Mu, Chunhua Shen, [Mulin Yu<sup>†</sup>](https://scholar.google.com/citations?user=w0Od3hQAAAAJ), [Bo Dai<sup>†</sup>](https://daibo.info/)
 
 <sup>†</sup> Corresponding authors.
 
